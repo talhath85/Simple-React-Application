@@ -1,9 +1,9 @@
-Install Node.js #nvm install 22 ✅
+Install Node.js **#nvm install 22**
 
-Perform #npm install ✅
+Perform **#npm install** 
 
-Install Vite #npm create vite@latest ✅
+Install Vite **#npm create vite@latest**
 
-Run the development server #npm run dev ✅
+Run the development server **#npm run dev**
 
-Enjoy!!
+**Enjoy!!**
